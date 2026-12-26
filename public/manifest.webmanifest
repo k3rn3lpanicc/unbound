@@ -1,0 +1,11 @@
+{
+  "name": "Unbound — Habit Tracker",
+  "short_name": "Unbound",
+  "description": "A private space to track progress beyond old habits.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
